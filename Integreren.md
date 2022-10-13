@@ -1,0 +1,1 @@
+Het integreren van de website heb ik op het begin gedaan via GitHub. Tijdens de bouwfase heb ik meerdere keren mijn aanpassingen gepusht zodat die meteen live stonden. 
