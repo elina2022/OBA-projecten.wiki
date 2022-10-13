@@ -1,0 +1,1 @@
+Ik heb gedurende het proces constant bijgehouden of alles er goed uitzag en werkte. Ik heb tijdens het testen de browser ingezoomd, smaller en breeder gemaakt en op verschillende apparaten gekeken. Zo had ik een goed beeld van wat ik nog moest verbeteren.
