@@ -1,4 +1,4 @@
-Welkom bij mijn wiki van de 'The client case' opdracht. Navigeer door de wiki met behulp van onderstaande links.
+Navigeer hieronder door de Wiki van mijn OBA Aanbevelingen project. 
 
 [Analyseren](https://github.com/elina2022/the-client-case/wiki/Analyseren)
 
