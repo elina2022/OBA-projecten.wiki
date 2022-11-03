@@ -1,1 +1,1 @@
-Ik heb voor dit project voor de OBA een nieuwe UserStory gekozen. Die ging over het mogelijk maken van vrije werkplekken vinden en reserveren
+Ik heb voor dit project voor de OBA een nieuwe UserStory gekozen. Die ging over het mogelijk maken van vrije werkplekken vinden en reserveren. Dit keer was de opdracht snel duidelijk en ben ik eigenlijk meteen begonnen met ontwerpen.
