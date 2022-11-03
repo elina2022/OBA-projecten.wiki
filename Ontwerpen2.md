@@ -1,0 +1,1 @@
+Ik wilde de pagina heel duidelijk en overzichtelijk maken dus met dat in gedachte ben ik gaan ontwerpen. Ik had het idee dat er te zien zou zijn wat voor soort werkplekken er zijn met welke faciliteiten en hoeveel daarvan. Vanaf daar zou je meteen die werkplek kunnen reserveren. Verder had ik al een sidenav die ik van plan was opnieuw te gebruiken. 
