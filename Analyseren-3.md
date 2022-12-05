@@ -1,1 +1,1 @@
-.
+Tijdens de derde sprint waar ik met de OBA werkte ben ik verder gegaan met userstory 2. Ik was niet erg tevreden met mijn eerste ontwerp dus ik besloot er een nieuwe voor te maken. Dit betekende dat de userstory al vrij bekend was voor mij en ik meteen door kon met de ontwerpfase.
