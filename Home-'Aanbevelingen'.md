@@ -1,4 +1,4 @@
-Navigeer hieronder door de Wiki van mijn 'OBA Aanbevelingen' project. 
+Navigeer hieronder door de Wiki van mijn 'Aanbevelingen' project. 
 
 [Analyseren](https://github.com/elina2022/the-client-case/wiki/Analyseren-1)
 
