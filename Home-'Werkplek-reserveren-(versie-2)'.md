@@ -1,4 +1,4 @@
-Navigeer hieronder door de Wiki van mijn 'OBA Werkplek reserveren (versie 2)' project. 
+Navigeer hieronder door de Wiki van mijn 'Werkplek reserveren (versie 2)' project. 
 
 [Analyseren](https://github.com/elina2022/the-client-case/wiki/Analyseren-3)
 
