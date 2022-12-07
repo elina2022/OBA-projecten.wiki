@@ -1,3 +1,3 @@
-Tijdens de bouwfase heb ik gebruik gemaakt van custom properties. 
+Tijdens de bouwfase heb ik gebruik gemaakt van custom properties voor de kleuren. Daaronder zitten de kleuren van de huisstijl van de OBA en nog een paar terugkomende detail kleuren. De main content had een margin-bottom nodig die even hoog was als de hoogte van de footer. Daar heb ik ook een custom property voor gebruikt zodat ik die gemakkelijk kon aanpassen zonder het dubbel te doen.
 
 ![image](https://user-images.githubusercontent.com/112861148/206129494-23ca01a7-1b99-4071-ab8c-bc198727dace.png)
