@@ -1,1 +1,0 @@
-Ik heb de website geïntegreerd op dezelfde link van mijn eerste pagina. Door op het vinkje in de nav te klikken kom je daar.
