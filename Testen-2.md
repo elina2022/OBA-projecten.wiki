@@ -1,1 +1,0 @@
-Ik heb zoals altijd getest gedurende het proces om te zien of alles werkte en er goed uitzag.
