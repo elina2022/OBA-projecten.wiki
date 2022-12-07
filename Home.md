@@ -1,4 +1,4 @@
-Welkom bij de Wiki van mijn projecten voor de OBA. Navigeer hieronder door naar een van de projecten.
+### Welkom bij de Wiki van mijn projecten voor de OBA. Navigeer hieronder door naar een van de projecten.
 
 [Aanbevelingen](https://github.com/elina2022/the-client-case/wiki/Home-'Aanbevelingen')
 
@@ -6,6 +6,7 @@ Welkom bij de Wiki van mijn projecten voor de OBA. Navigeer hieronder door naar 
 
 [Werkplek reserveren (versie 2)](https://github.com/elina2022/the-client-case/wiki/Home-'Werkplek-reserveren-(versie-2)')
 
+**Voor het proces van het testen en integreren kan je hieronder een kijkje nemen.**
 
 [Testen](https://github.com/elina2022/OBA-projecten/wiki/Testen)
 
